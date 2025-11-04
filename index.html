@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Aysel’e Özel — Burak'tan 💖</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{--pink:#ffb3d9;--dark:#e60073;}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(circle at 10% 10%, #fff7fb, #ffddee 60%);
+       font-family:Montserrat,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+       color:var(--dark);overflow-x:hidden;}
+  h1{text-align:center;margin:20px 0;font-size:clamp(22px,6vw,40px);text-shadow:0 2px 6px rgba(230,0,115,0.12);}
+  p.lead{text-align:center;margin:0 0 16px;color:#8c0056;font-size:clamp(13px,3vw,17px);}
+  .center{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:16px;}
+  .btn{background:linear-gradient(90deg,var(--pink),#ff80bf);border:none;color:white;padding:10px 14px;border-radius:999px;
+       font-weight:700;cursor:pointer;box-shadow:0 0 18px rgba(230,0,115,0.35);transition:transform .2s, box-shadow .2s;}
+  .btn:hover{transform:scale(1.05);}
+  #messageBox{margin:10px auto;max-width:600px;background:rgba(255,255,255,0.8);padding:14px;border-radius:12px;text-align:center;
+              box-shadow:0 8px 30px rgba(0,0,0,0.08);}
+  .photos{display:none;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:20px;}
+  .photo{width:140px;height:180px;border-radius:12px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.15);}
+  .photo img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+  .photo:hover img{transform:scale(1.08);}
+  .letter-modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.5);z-index:1000;}
+  .letter-card{background:white;padding:20px;border-radius:12px;max-width:700px;width:90%;position:relative;
+               box-shadow:0 10px 50px rgba(0,0,0,0.3);}
+  .close-x{position:absolute;right:12px;top:10px;cursor:pointer;font-size:18px;font-weight:bold;}
+  .letter-text{white-space:pre-wrap;line-height:1.6;color:#33001a;}
+  footer{text-align:center;margin:30px 0 20px;font-size:14px;color:#99004d;}
+  .heart{position:fixed;pointer-events:none;z-index:999;font-size:18px;animation:floatUp linear forwards;}
+  @keyframes floatUp{0%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-100vh)}}
+</style>
+</head>
+<body>
+
+<h1>🎂 Doğum Günün Kutlu Olsun, Aysel 💖</h1>
+<p class="lead">Bu sürpriz Burak tarafından hazırlandı — tüm kalbimle, senin için 💞</p>
+
+<div class="center">
+  <button class="btn" id="openLetterBtn">💌 Mektubu Aç</button>
+  <button class="btn" id="msgBtn">✨ Rastgele Mesaj</button>
+  <button class="btn" id="photoBtn">📷 Fotoğrafları Göster</button>
+  <button class="btn" id="poemBtn">📜 Şiir Oku</button>
+  <button class="btn" id="rainBtn">💐 Kalp Yağmuru</button>
+</div>
+
+<div id="messageBox">Merhaba Aysel 💕 — Mektubu açabilir veya butonlara dokunabilirsin.</div>
+
+<!-- FOTOĞRAFLAR -->
+<div class="photos" id="photosSection">
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=1qrPI3KEx8L8vQZ7_JWYJXnpjOLmuIb6O"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=1JYa9iaYaENVVH8XGo132iqn2GCur3UhF"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=1J9legMCk0tRfgMPHyk_uRqR_cWxZJN_1"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=17q_n4KusOsmaXKKdj2jjIZoScO-ZvPyC"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=1mgTtNMgNe2El12mTI8F3Kw6zv1f30vr5"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=1Ke91Q9zkqellTSPNDsTF8lDbda0Oc_xI"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=1rjU89p3QrbFPHtxKTL_FTPL5sQcSp24z"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=16ZFhte3FhrfSFoGNlyJaYe_0wOzxSVN-"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=1zEYhgTBVyrPw6DlkNnU_Z8VpE75ZSoSA"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=1p56SKNOs3F5pahhcnyUdZ6163fi1tSr9"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=1oiIVeL9Prq_5fgxDVwIM8zYZet9lqiJa"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=1nQ3VPfQzZSZOqHIz9oAU5MriGorAbX75"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=16uwOq-I8DN4Qzms7WY2-UBEyjJRUnFaV"></div>
+  <div class="photo"><img src="https://drive.google.com/uc?export=view&id=1yKvFR9WwY0tvLiSBtYNRB5cV2yqbDzJD"></div>
+</div>
+
+<!-- MEKTUP MODAL -->
+<div class="letter-modal" id="letterModal">
+  <div class="letter-card">
+    <div class="close-x" id="closeLetter">✕</div>
+    <h2>Sevgili Aysel,</h2>
+    <div class="letter-text">
+Yıllar sonra belkide içimdeki çocuğu güldürebilen birini buldum sence bu kolayca vazgeçilebilecek bir şey mi?
+Benim dünyam senden sonra güzelleşti, Allah seni sol yanımdan hiç ayırmasın.
+Başımı kaldırıp bakamam kimseye; neyim varsa, neyim eksikse yerine sensin.
+Hani derler ya ömründe bir kez çıkar karşına, öylesin işte.
+İlksin, sonsun, sonsuzsun bende.
+Sen bana iyi ki yârsın. 
+Hislerimi kelimelere sığdıramasam da, kalbim hep seninle.
+Gün gelecek, mesafelerin engelini de aşacağız beraber. 
+Acele etme minnoş kuşum, senin baharın herkesinkinden daha çiçekli ve pespembe olacak. 💗
+    </div>
+  </div>
+</div>
+
+<!-- ŞİİR MODAL -->
+<div class="letter-modal" id="poemModal">
+  <div class="letter-card">
+    <div class="close-x" id="closePoem">✕</div>
+    <h2>Bir Şiir 💫</h2>
+    <div class="letter-text">
+Yanımda değilsin ama gözümün daldığı her yerdesin. 
+Rüzgâr sana dokunuyor gibi, gökyüzüne baktığımda senin gözlerinin derinliğini görüyorum.
+Her küçük ayrıntıda senin izini arıyorum; kahvenin buğusunda, ışıkların yansımasında...
+Mesafeler aramızda engel olsa da, kalbim hep seninle.
+Sana dokunamasam da, ruhum sana sarılıyor.
+Ve biliyorum; yakında yanında olacağım günü sabırsızlıkla bekliyorum 💞
+    </div>
+  </div>
+</div>
+
+<footer>
+🎵 Hande Ünsal - Halim  
+<br>Bu site Burak tarafından Aysel’e kalpten sevgilerle hazırlandı 💞
+</footer>
+
+<!-- Spotify Player -->
+<iframe style="border-radius:12px;position:fixed;bottom:15px;right:15px;z-index:999;width:300px;height:80px;"
+src="https://open.spotify.com/embed/track/06mKAmOzCoaBxyvRRr8U6L?utm_source=generator&autoplay=1" 
+width="100%" height="152" frameBorder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+
+<script>
+const messageBox=document.getElementById('messageBox');
+const photos=document.getElementById('photosSection');
+const modal=document.getElementById('letterModal');
+const poemModal=document.getElementById('poemModal');
+
+function popHearts(n=10){
+  for(let i=0;i<n;i++){
+    const h=document.createElement('div');
+    h.className='heart';
+    h.textContent=['💖','💗','💕'][Math.floor(Math.random()*3)];
+    h.style.left=Math.random()*100+'vw';
+    h.style.animationDuration=2+Math.random()*3+'s';
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),5000);
+  }
+}
+
+document.getElementById('openLetterBtn').onclick=()=>{modal.style.display='flex';popHearts(15);}
+document.getElementById('closeLetter').onclick=()=>{modal.style.display='none';}
+document.getElementById('poemBtn').onclick=()=>{poemModal.style.display='flex';popHearts(10);}
+document.getElementById('closePoem').onclick=()=>{poemModal.style.display='none';}
+
+document.getElementById('msgBtn').onclick=()=>{
+  const msgs=["Gülüşünle her şey güzelleşiyor 💕","Seninle her gün özel 💗","Kalbim sadece seni yazıyor 💞","Aysel, iyi ki varsın 🌸"];
+  messageBox.textContent=msgs[Math.floor(Math.random()*msgs.length)];
+  popHearts(10);
+};
+
+document.getElementById('photoBtn').onclick=()=>{
+  photos.style.display=photos.style.display==='none'?'flex':'none';
+  popHearts(10);
+};
+
+document.getElementById('rainBtn').onclick=()=>{popHearts(40);}
+</script>
+</body>
+</html>
